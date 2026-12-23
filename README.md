@@ -227,7 +227,7 @@ the file every time the code gets run.
 ``` r
 library(BiocFileCache)
 bfc <- BiocFileCache::BiocFileCache()
-url <- "https://www.mirbase.org/download/hsa.gff3"
+url <- "https://www.mirbase.org/download_version_genome_files/22.1/hsa.gff3"
 bquery <- bfcquery(bfc, url, "rname", exact = TRUE)
 if (!nrow(bquery))
     bfcadd(x = bfc, rname = url, rtype = "web", download = TRUE)
@@ -321,7 +321,7 @@ library(txdbmaker)
 txdb <- makeTxDbFromGFF(
     file = gff_remote,
     format = "gff3",
-    dataSource = "https://www.mirbase.org/download/hsa.gff3",
+    dataSource = "https://www.mirbase.org/download_version_genome_files/22.1/hsa.gff3",
     organism = "Homo sapiens",
     taxonomyId = 9606
 )
@@ -341,7 +341,7 @@ txdb
 #> TxDb object:
 #> # Db type: TxDb
 #> # Supporting package: GenomicFeatures
-#> # Data source: https://www.mirbase.org/download/hsa.gff3
+#> # Data source: https://www.mirbase.org/download_version_genome_files/22.1/hsa.gff3
 #> # Organism: Homo sapiens
 #> # Taxonomy ID: 9606
 #> # Genome: NA
