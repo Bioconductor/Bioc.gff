@@ -47,6 +47,7 @@ importFrom(BiocBaseUtils,
 importFrom(BiocGenerics,
   end,
   path,
+  relist,
   score,
   start,
   strand,
@@ -114,7 +115,6 @@ importFrom(utils,
   head,
   packageVersion,
   read.table,
-  relist,
   write.table
 )
 useDynLib(Bioc.gff, .registration=TRUE)
