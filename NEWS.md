@@ -1,3 +1,12 @@
+# Bioc.gff 1.4.1
+
+## BUG FIXES AND MINOR IMPROVEMENTS
+
+* `import()` and `readGFF()` return multi-value GFF3 attributes such as
+  `Parent` and `Alias` as `CharacterList` columns, as documented, instead
+  of ordinary lists. `export()` no longer writes them as R code, e.g.
+  `Parent=c("t1"%2c "t2")` or `Parent=character(0)` (@LiNk-NY).
+
 # Bioc.gff 1.4.0
 
 ## SIGNIFICANT USER-VISIBLE CHANGES
