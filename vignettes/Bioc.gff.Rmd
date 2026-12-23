@@ -137,7 +137,7 @@ URLs directly, allowing you to read GFF files hosted on remote servers.
 In this example, we read a GFF3 file from the miRBase database:
 
 ```{r read-gff-remote-direct,eval=FALSE}
-remote_gff_url <- "https://www.mirbase.org/download/hsa.gff3"
+remote_gff_url <- "https://www.mirbase.org/download_version_genome_files/22.1/hsa.gff3"
 import(remote_gff_url, version = "3")
 ```
 
@@ -149,7 +149,7 @@ vignette is re-built on the Bioconductor Build System (BBS). We use the
 ```{r read-gff-remote}
 library(BiocFileCache)
 bfc <- BiocFileCache::BiocFileCache()
-remote_gff_url <- "https://www.mirbase.org/download/hsa.gff3"
+remote_gff_url <- "https://www.mirbase.org/download_version_genome_files/22.1/hsa.gff3"
 bquery <- bfcquery(bfc, remote_gff_url, "rname", exact = TRUE)
 if (!nrow(bquery))
     bfcadd(x = bfc, rname = remote_gff_url, rtype = "web", download = TRUE)
@@ -196,7 +196,7 @@ library(txdbmaker)
 txdb <- makeTxDbFromGFF(
     file = gff_local,
     format = "gff3",
-    dataSource = "https://www.mirbase.org/download/hsa.gff3",
+    dataSource = "https://www.mirbase.org/download_version_genome_files/22.1/hsa.gff3",
     organism = "Homo sapiens",
     taxonomyId = 9606
 )
