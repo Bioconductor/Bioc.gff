@@ -62,4 +62,4 @@ Collate:
     'index.R'
     'metadataFromNCBI.R'
     'utilities.R'
-Config/roxygen2/version: 8.1.1
+Config/roxygen2/version: 8.1.2
